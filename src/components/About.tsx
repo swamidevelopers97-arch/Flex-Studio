@@ -25,17 +25,19 @@ export default function About() {
             <div className="img-zoom overflow-hidden rounded-[28px] shadow-xl shadow-slate-900/10">
               <img
                 src={aboutImg}
-                alt="Flex Studio Gym training floor"
+                alt="Flex Studio Gym strength and cardio training floor in Chhatrapati Sambhajinagar"
                 className="aspect-[4/3] w-full object-cover"
                 loading="lazy"
+                decoding="async"
               />
             </div>
             <div className="img-zoom absolute -bottom-10 -right-2 hidden w-56 overflow-hidden rounded-3xl border-4 border-white shadow-2xl sm:block lg:-right-6">
               <img
                 src={aboutImg2}
-                alt="Barbell and weight plates"
+                alt="Barbell and weight plates at Flex Studio Gym"
                 className="aspect-square w-full object-cover"
                 loading="lazy"
+                decoding="async"
               />
             </div>
             <div className="absolute -left-3 -top-5 flex items-center gap-2.5 rounded-2xl bg-slate-900 px-4 py-3 text-white shadow-xl lg:-left-6">

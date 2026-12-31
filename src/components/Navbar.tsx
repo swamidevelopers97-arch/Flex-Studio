@@ -83,9 +83,10 @@ export default function Navbar() {
           <a href="#home" className="group flex items-center gap-3">
             <img
               src={new URL("../assets/Flex-Studio-8K.webp", import.meta.url).href}
-              alt=""
+              alt="Flex Studio Gym logo"
               width={72}
               height={44}
+              decoding="async"
               className="h-11 w-16 shrink-0 rounded-lg object-cover sm:w-[72px]"
             />
             <span className="leading-none">
@@ -99,7 +100,7 @@ export default function Navbar() {
           </a>
 
           {/* Desktop links */}
-          <nav className="hidden items-center gap-1 lg:flex">
+          <nav aria-label="Primary navigation" className="hidden items-center gap-1 lg:flex">
             {links.map((l) => (
               <a
                 key={l.href}
@@ -146,7 +147,7 @@ export default function Navbar() {
             open ? "max-h-[480px] border-t border-slate-100" : "max-h-0"
           )}
         >
-          <nav className="space-y-1 px-4 py-4">
+          <nav aria-label="Mobile navigation" className="space-y-1 px-4 py-4">
             {links.map((l) => (
               <a
                 key={l.href}

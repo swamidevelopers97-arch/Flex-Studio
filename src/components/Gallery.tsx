@@ -97,13 +97,15 @@ export default function Gallery() {
             <Reveal key={p.label} delay={((i % 4) + 1) as 1 | 2 | 3 | 4} className={cn(p.span)}>
               <button
                 onClick={() => setLightbox(i)}
+                aria-label={`View ${p.label} photo full screen`}
                 className="group relative block h-full w-full overflow-hidden rounded-3xl text-left shadow-sm transition hover:shadow-xl"
               >
                 <img
                   src={p.src}
-                  alt={p.label}
+                  alt={`${p.label} at Flex Studio Gym Chhatrapati Sambhajinagar`}
                   className="h-full min-h-44 w-full object-cover transition duration-700 group-hover:scale-110"
                   loading="lazy"
+                  decoding="async"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 transition duration-500 group-hover:opacity-100" />
                 <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-4 opacity-0 transition duration-500 group-hover:opacity-100">
@@ -135,7 +137,7 @@ export default function Gallery() {
             <a
               href="https://instagram.com"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="rounded-xl bg-slate-900 px-6 py-3 text-[13.5px] font-bold text-white transition hover:bg-brand-600"
             >
               @flexstudiogym
@@ -183,8 +185,9 @@ export default function Gallery() {
           >
             <img
               src={photos[lightbox].src}
-              alt={photos[lightbox].label}
+              alt={`${photos[lightbox].label} at Flex Studio Gym Chhatrapati Sambhajinagar`}
               className="max-h-[78vh] w-full rounded-2xl object-contain shadow-2xl"
+              decoding="async"
             />
             <figcaption className="mt-4 flex items-center justify-between text-white">
               <span className="text-sm font-semibold">{photos[lightbox].label}</span>

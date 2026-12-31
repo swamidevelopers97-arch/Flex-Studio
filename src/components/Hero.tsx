@@ -14,7 +14,7 @@ const stats = [
 
 export default function Hero() {
   return (
-    <section id="home" className="relative overflow-hidden bg-white pt-[76px] md:pt-[118px]">
+    <section id="home" aria-label="Flex Studio Gym hero" className="relative overflow-hidden bg-white pt-[76px] md:pt-[118px]">
       {/* Background decor */}
       <div className="dot-grid pointer-events-none absolute inset-0 opacity-60" />
       <div className="pointer-events-none absolute -right-40 -top-40 h-[480px] w-[480px] rounded-full bg-brand-100/70 blur-3xl" />
@@ -50,6 +50,7 @@ export default function Hero() {
                     viewBox="0 0 200 12"
                     fill="none"
                     preserveAspectRatio="none"
+                    aria-hidden="true"
                   >
                     <path
                       d="M2 9C60 3 140 3 198 8"
@@ -109,9 +110,10 @@ export default function Hero() {
                       <img
                         key={i}
                         src={src}
-                        alt="Member"
+                        alt={`Flex Studio Gym member ${i + 1}`}
                         className="h-10 w-10 rounded-full border-2 border-white object-cover shadow"
                         loading="lazy"
+                        decoding="async"
                       />
                     ))}
                   </div>
@@ -138,7 +140,9 @@ export default function Hero() {
               <div className="img-zoom relative overflow-hidden rounded-[28px] shadow-2xl shadow-slate-900/20">
                 <img
                   src={heroImg}
-                  alt="Flex Studio Gym interior with strength training machines and benches"
+                  alt="Flex Studio Gym interior in Satara Deolai Parisar, Chhatrapati Sambhajinagar with strength training machines and benches"
+                  fetchPriority="high"
+                  decoding="async"
                   className="aspect-[4/3] w-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/50 via-transparent to-transparent" />
@@ -165,9 +169,10 @@ export default function Hero() {
               <div className="animate-float-slow absolute -left-4 -top-6 hidden items-center gap-3 rounded-2xl border border-slate-100 bg-white p-3 pr-5 shadow-xl shadow-slate-900/10 sm:flex lg:-left-10">
                 <img
                   src={coachImg}
-                  alt="Head Coach Ganesh Dusariya"
+                  alt="Head Coach Ganesh Dusariya — Mr. India at Flex Studio Gym"
                   className="h-14 w-14 rounded-xl object-cover"
                   loading="lazy"
+                  decoding="async"
                 />
                 <div className="leading-tight">
                   <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-brand-600">

@@ -67,9 +67,10 @@ export default function Programs() {
                 <div className="img-zoom relative h-52 overflow-hidden">
                   <img
                     src={p.img}
-                    alt={p.title}
+                    alt={`${p.title} program at Flex Studio Gym Chhatrapati Sambhajinagar`}
                     className="h-full w-full object-cover"
                     loading="lazy"
+                    decoding="async"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-900/70 via-slate-900/10 to-transparent" />
                   <span className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-[10.5px] font-bold uppercase tracking-wider text-slate-800 backdrop-blur">

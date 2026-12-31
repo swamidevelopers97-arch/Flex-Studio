@@ -53,7 +53,7 @@ export default function Footer() {
                   key={s.label}
                   href={s.href}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   aria-label={s.label}
                   className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/5 text-slate-300 ring-1 ring-white/10 transition hover:bg-brand-600 hover:text-white"
                 >
@@ -117,9 +117,14 @@ export default function Footer() {
               </li>
               <li className="flex gap-3">
                 <Phone size={17} className="mt-0.5 shrink-0 text-brand-400" />
-                <a href="tel:+918888363921" className="font-bold text-white transition hover:text-brand-300">
-                  088883 63921
-                </a>
+                <div>
+                  <a href="tel:+918888363921" className="block font-bold text-white transition hover:text-brand-300">
+                    088883 63921
+                  </a>
+                  <a href="mailto:flexstudiogym@gmail.com" className="mt-1 block text-[12.5px] text-slate-400 transition hover:text-brand-300">
+                    flexstudiogym@gmail.com
+                  </a>
+                </div>
               </li>
               <li className="flex gap-3">
                 <Clock size={17} className="mt-0.5 shrink-0 text-brand-400" />

@@ -84,7 +84,7 @@ export default function Contact() {
                 <a
                   href="https://maps.google.com/?q=Flex+Studio+Gym+Chhatrapati+Sambhajinagar"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-bold text-brand-700 transition hover:gap-2.5"
                 >
                   <Navigation size={14} /> Get Directions
@@ -135,9 +135,12 @@ export default function Contact() {
                 >
                   088883 63921
                 </a>
-                <p className="mt-1 flex items-center gap-1.5 text-[13px] text-slate-500">
+                <a
+                  href="mailto:flexstudiogym@gmail.com"
+                  className="mt-1 flex items-center gap-1.5 text-[13px] text-slate-500 transition hover:text-brand-700"
+                >
                   <Mail size={13} /> flexstudiogym@gmail.com
-                </p>
+                </a>
               </div>
             </Reveal>
           </div>
@@ -282,6 +285,8 @@ export default function Contact() {
                 >
                   <button
                     onClick={() => setOpenFaq(openFaq === i ? null : i)}
+                    aria-expanded={openFaq === i}
+                    aria-controls={`faq-answer-${i}`}
                     className="flex w-full items-center justify-between gap-4 px-6 py-4.5 text-left"
                   >
                     <span className="text-[14.5px] font-bold text-slate-900">{f.q}</span>
@@ -295,6 +300,7 @@ export default function Contact() {
                     </span>
                   </button>
                   <div
+                    id={`faq-answer-${i}`}
                     className={cn(
                       "grid transition-all duration-400",
                       openFaq === i ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"

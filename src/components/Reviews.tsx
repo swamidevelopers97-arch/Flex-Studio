@@ -92,7 +92,7 @@ export default function Reviews() {
               <a
                 href="https://maps.google.com"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="mt-8 inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 px-5 py-3 text-[13.5px] font-bold text-slate-800 transition hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
               >
                 <BadgeCheck size={16} className="text-emerald-600" />

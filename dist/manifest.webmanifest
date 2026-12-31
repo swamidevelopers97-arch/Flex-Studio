@@ -1,0 +1,10 @@
+{
+  "name": "Flex Studio Gym — Chhatrapati Sambhajinagar",
+  "short_name": "Flex Studio",
+  "description": "Chhatrapati Sambhajinagar's 5.0★ rated gym in Satara Deolai Parisar, led by Mr. India Ganesh Dusariya.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ea430c",
+  "lang": "en-IN"
+}

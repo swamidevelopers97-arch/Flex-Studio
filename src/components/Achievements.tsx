@@ -84,9 +84,10 @@ export default function Achievements() {
             <div className="group relative overflow-hidden rounded-[28px] border border-white/10 shadow-2xl">
               <img
                 src={heroAthlete}
-                alt="Mr. India Ganesh Dusariya posing"
+                alt="Mr. India Ganesh Dusariya, Head Coach and Founder of Flex Studio Gym"
                 className="aspect-[3/4] w-full object-cover object-top origin-top transition duration-700 group-hover:scale-105"
                 loading="lazy"
+                decoding="async"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
               <div className="absolute inset-x-0 bottom-0 p-6">
@@ -103,7 +104,7 @@ export default function Achievements() {
               <a
                 href="https://instagram.com"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-white/15 text-white backdrop-blur transition hover:bg-brand-600"
                 aria-label="Instagram profile"
               >
@@ -174,7 +175,7 @@ export default function Achievements() {
             <a
               href="https://instagram.com"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="rounded-xl border border-white/15 px-5 py-2.5 text-[13px] font-bold text-white transition hover:border-brand-500 hover:bg-brand-600"
             >
               @flexstudiogym
@@ -188,14 +189,15 @@ export default function Achievements() {
               <a
                 href="https://instagram.com"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="group relative block overflow-hidden rounded-3xl border border-white/10"
               >
                 <img
                   src={s.img}
-                  alt={s.caption}
+                  alt={`${s.caption} — Flex Studio Gym Instagram`}
                   className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-110"
                   loading="lazy"
+                  decoding="async"
                 />
                 <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-black/85 via-black/20 to-transparent p-5 opacity-0 transition duration-500 group-hover:opacity-100">
                   <p className="text-[13px] font-semibold leading-snug text-white">{s.caption}</p>
